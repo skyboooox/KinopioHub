@@ -202,7 +202,7 @@ git -C .wiki/checkout commit -m "Update Wiki"
 git -C .wiki/checkout push
 ```
 
-Commit portal sources separately. Publishing a Wiki does not publish SDK code or packages. Keep real test endpoints, credentials and experiment logs in the private development workspace.
+Commit portal sources separately. Publishing a Wiki does not publish SDK code or packages. Keep real test endpoints and credentials in the private development workspace.
 
 <a id="chapter-6"></a>
 ## Publishing
@@ -223,4 +223,4 @@ Build each repository’s artifacts from the commit named by its release tag. Ch
 3. Verify registry or release-attachment installation after upload. Source-checkout success does not verify the distributed artifact.
 4. Upgrade participating SDKs together to protocol 4 using the [migration guide](troubleshooting.md#chapter-6).
 
-Publish the portal sources and generated Wiki after the reviewed SDK instructions and artifacts agree. Tags, GitHub releases, package registries and the separate Wiki repository are distinct publication steps; check each result. Never include private endpoints, credentials, device test headers or internal experiment output in an artifact.
+Publish the portal sources and generated Wiki after the reviewed SDK instructions and artifacts agree. Tags, GitHub releases, package registries and the separate Wiki repository are distinct publication steps; check each result. Never include private endpoints, credentials or device test headers in an artifact.

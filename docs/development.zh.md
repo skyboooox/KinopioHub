@@ -202,7 +202,7 @@ git -C .wiki/checkout commit -m "Update Wiki"
 git -C .wiki/checkout push
 ```
 
-入口源文件需要另行提交。发布 Wiki 不会发布 SDK 代码或软件包。真实测试地址、凭据和实验日志只放在私有开发工作区。
+入口源文件需要另行提交。发布 Wiki 不会发布 SDK 代码或软件包。真实测试地址和凭据只放在私有开发工作区。
 
 <a id="chapter-6"></a>
 ## 发布流程
@@ -223,4 +223,4 @@ git -C .wiki/checkout push
 3. 上传后验证注册表或发布附件安装；源码通过不代表分发构件通过。
 4. 按[迁移指南](troubleshooting.zh.md#chapter-6)，将参与互通的 SDK 一起升级到协议 4。
 
-SDK 安装说明与已验收构件一致后，发布入口仓库正文及生成的 Wiki。标签、GitHub Release、包注册表和独立 Wiki 仓库是不同的发布步骤，应分别核对结果。构件不得包含私有测试入口、凭据、设备测试头文件或内部实验输出。
+SDK 安装说明与已验收构件一致后，发布入口仓库正文及生成的 Wiki。标签、GitHub Release、包注册表和独立 Wiki 仓库是不同的发布步骤，应分别核对结果。构件不得包含私有测试入口、凭据或设备测试头文件。
